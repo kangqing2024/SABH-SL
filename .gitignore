@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+.env*
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.log
+*.zip
+data/*
+!data/manifest.csv
